@@ -14,4 +14,4 @@ uhhhh...... check out
 
 [Teto Territory](https://sumghostdevelops.github.io/TetoTerritoryMemeSite/)
 
-[Fire's At RIT]([https://github.com/SumGhostDevelops/Sumg.host](https://firealarmatrit.wasmer.app/))
+[Fire's At RIT](https://firealarmatrit.wasmer.app/)
